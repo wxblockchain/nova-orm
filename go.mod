@@ -1,10 +1,10 @@
-module github.com/china-wanxiang-blockchain/nova-orm
+module github.com/wxblockchain/nova-orm
 
 go 1.25.0
 
 require (
-	github.com/china-wanxiang-blockchain/nova-log v0.1.0
-	github.com/china-wanxiang-blockchain/nova-snowflake v1.0.0
+	github.com/wxblockchain/nova-log v0.1.1
+	github.com/wxblockchain/nova-snowflake v1.0.1
 	gorm.io/gorm v1.31.2
 )
 

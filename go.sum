@@ -1,7 +1,3 @@
-github.com/china-wanxiang-blockchain/nova-log v0.1.0 h1:LUvw8ikX8bIN13qHbLv2wUkCtUYlejGaIXpJW2qRCGs=
-github.com/china-wanxiang-blockchain/nova-log v0.1.0/go.mod h1:WL1PCjBjx/rfix1cGondT7aDyH8wf1Vm7lcj011TSho=
-github.com/china-wanxiang-blockchain/nova-snowflake v1.0.0 h1:e6dmIORHLnSHsTUdT/cAa9cx2gOgmI57gHWyXR++gxg=
-github.com/china-wanxiang-blockchain/nova-snowflake v1.0.0/go.mod h1:2BxIPE7Z/7kB3k6D6Z4Kzv0yHbcZXhH8G3Y4fRKVt00=
 github.com/coreos/go-systemd/v22 v22.5.0/go.mod h1:Y58oyj3AT4RCenI/lSvhwexgC+NSVTIJ3seZv2GcEnc=
 github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c=
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
@@ -28,6 +24,10 @@ github.com/sirupsen/logrus v1.9.4 h1:TsZE7l11zFCLZnZ+teH4Umoq5BhEIfIzfRDZ1Uzql2w
 github.com/sirupsen/logrus v1.9.4/go.mod h1:ftWc9WdOfJ0a92nsE2jF5u5ZwH8Bv2zdeOC42RjbV2g=
 github.com/stretchr/testify v1.10.0 h1:Xv5erBjTwe/5IxqUQTdXv5kgmIvbHo3QQyRwhJsOfJA=
 github.com/stretchr/testify v1.10.0/go.mod h1:r2ic/lqez/lEtzL7wO/rwa5dbSLXVDPFyf8C91i36aY=
+github.com/wxblockchain/nova-log v0.1.1 h1:19HiddTNygaYkR4j582u/5IlSTsTiMRNoy6G0vbRHEw=
+github.com/wxblockchain/nova-log v0.1.1/go.mod h1:y5JG4qbzTpSo91TUhL2VWLzh+Q+If4oXpLQYkqXiHaQ=
+github.com/wxblockchain/nova-snowflake v1.0.1 h1:zjmTUSBJSC2BgPYehYSupf1hP0z2I8CDkNOwblBX+MQ=
+github.com/wxblockchain/nova-snowflake v1.0.1/go.mod h1:ZRNHSshglgcPUJ9cFQ20RVnc2wceIU23R4+tqexX5qI=
 go.uber.org/goleak v1.3.0 h1:2K3zAYmnTNqV73imy9J1T3WC+gmCePx2hEGkimedGto=
 go.uber.org/goleak v1.3.0/go.mod h1:CoHD4mav9JJNrW/WLlf7HGZPjdw8EucARQHekz1X6bE=
 go.uber.org/multierr v1.10.0 h1:S0h4aNzvfcFsC3dRF1jLoaov7oRaKqRGC/pUEJ2yvPQ=

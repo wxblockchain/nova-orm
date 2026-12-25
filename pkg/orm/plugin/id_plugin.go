@@ -3,8 +3,8 @@ package plugin
 import (
 	"reflect"
 
-	"github.com/china-wanxiang-blockchain/nova-log/pkg/nlog"
-	"github.com/china-wanxiang-blockchain/nova-snowflake/snowflake"
+	"github.com/wxblockchain/nova-log/pkg/nlog"
+	"github.com/wxblockchain/nova-snowflake/snowflake"
 
 	"gorm.io/gorm"
 	"gorm.io/gorm/schema"
