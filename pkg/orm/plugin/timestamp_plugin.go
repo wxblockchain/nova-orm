@@ -2,16 +2,18 @@ package plugin
 
 import (
 	"context"
-	"github.com/china-wanxiang-blockchain/nova-common/logger"
-	"gorm.io/gorm"
 	"reflect"
+
+	"github.com/china-wanxiang-blockchain/nova-log/pkg/nlog"
+
+	"gorm.io/gorm"
 )
 
 type wxTimestampPlugin struct {
-	logger logger.Logger
+	logger nlog.Logger
 }
 
-func NewTimestampPlugin(logger logger.Logger) gorm.Plugin {
+func NewTimestampPlugin(logger nlog.Logger) gorm.Plugin {
 	return &wxTimestampPlugin{
 		logger: logger,
 	}

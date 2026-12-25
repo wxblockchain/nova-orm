@@ -1,23 +1,26 @@
 package plugin
 
 import (
-	"github.com/china-wanxiang-blockchain/nova-common/logger"
+	"reflect"
+
+	"github.com/china-wanxiang-blockchain/nova-log/pkg/nlog"
 	"github.com/china-wanxiang-blockchain/nova-snowflake/snowflake"
+
 	"gorm.io/gorm"
 	"gorm.io/gorm/schema"
-	"reflect"
 )
 
 type wxIdPlugin struct {
 	idGenerator snowflake.Snowflake
-	logger      logger.Logger
+	logger      nlog.Logger
 }
 
 // NewWxIdPlugin 创建插件实例
 // 参数
-//   logger - 日志
-//   idGenerator - id生成
-func NewWxIdPlugin(logger logger.Logger, idGenerator snowflake.Snowflake) gorm.Plugin {
+//
+//	logger - 日志
+//	idGenerator - id生成
+func NewWxIdPlugin(logger nlog.Logger, idGenerator snowflake.Snowflake) gorm.Plugin {
 	return &wxIdPlugin{
 		idGenerator: idGenerator,
 		logger:      logger,
