@@ -32,7 +32,9 @@ func (*wxIdPlugin) Name() string {
 }
 
 func (w *wxIdPlugin) Initialize(db *gorm.DB) error {
-	w.idGenerator = snowflake.InitDefaultSnowflake(w.logger)
+	if w.idGenerator == nil {
+		w.idGenerator = snowflake.InitDefaultSnowflake(w.logger)
+	}
 	return db.Callback().Create().Before("gorm:create").Register("wx_before_create", w.setId)
 }
 
