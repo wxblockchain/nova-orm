@@ -3,10 +3,10 @@
 GORM plugins for IDs and timestamps.
 
 ```sh
-go get github.com/china-wanxiang-blockchain/nova-orm@v0.1.0
+go get github.com/wxblockchain/nova-orm/orm/plugin@v0.1.1
 ```
 
-Use `v0.1.0` for `/orm/plugin` and `v1.0.0` or `v1.0.1` for `/pkg/orm/plugin`.
+Use `v0.1.1` for `/orm/plugin` with nova-snowflake v0, or `v1.0.2` for `/pkg/orm/plugin` with nova-snowflake v1. The latest stable version uses `/pkg/orm/plugin`.
 
 ## License
 
